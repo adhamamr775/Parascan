@@ -1,0 +1,5 @@
+The quick brown fox jumps over the lazy dog.
+The dog did not mind; the fox was quick.
+
+A second paragraph follows after the blank line.
+The end.
